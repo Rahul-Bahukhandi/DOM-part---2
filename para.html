@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document Object Model</title>
+    <style>
+        #my-id{
+            color: darkred;
+            background-color: goldenrod;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PARAGRAPH -->
+    <p class="my-para">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, optio.
+    </p>
+
+    <!-- DIV -->
+    <div class="first-div">This is the first div.</div>
+    <div class="second-div">This is the second div.</div>
+    <!--  -->
+    <p id="id">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptas molestiae ullam repellat non numquam esse sint minus incidunt qui nostrum! Iure, quos vel? Illum quaerat quisquam optio sapiente consectetur, rerum fugiat deserunt, cumque molestias harum impedit eius eos alias officiis nam quis. Ad odit, excepturi repudiandae voluptatum laudantium quisquam. Ad.</p>
+
+    <script>
+
+        // make a <p> in html and write a para in this. select this by getelementsbyclassadd this in that para:"this para is changed by JS"
+
+        let para = document.getElementsByClassName("my-para");
+        console.log(para[0].innerHTML);
+        para[0].innerHTML = "This para is changed by JS";
+        console.log(para[0].innerHTML);
+
+        //make two divs in the html replace the content of first div by "replaced content" in the second div add the content "this is added content"
+
+        let firstDiv = document.getElementsByClassName("first-div");
+        console.log(firstDiv[0].innerHTML);
+        let secondDiv = document.getElementsByClassName("second-div");
+        console.log(secondDiv[0].innerHTML);
+        firstDiv[0].innerHTML = "replaced content";
+        console.log(firstDiv[0].innerHTML);
+        secondDiv[0].innerHTML += " this is added content";
+        console.log(secondDiv[0].innerHTML);
+        
+        // i want to change the id.
+        let paraId = document.getElementById("id");
+        console.log(paraId.innerHTML);
+        console.log(paraId.getAttribute("id"));
+        console.log(paraId.setAttribute("id", "my-id"));
+
+    </script>
+</body>
+
+</html>
